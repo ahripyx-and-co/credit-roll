@@ -18,3 +18,18 @@ Before running this project, you need:
    - Download `raylib-6.0_win64_msvc16.zip` (or latest MSVC version)
 
 2. Extract to `C:\raylib`:
+
+### Building and Running
+
+In your terminal make sure you are inside of your project root folder
+```bash
+cd credit-roll
+```
+To build for the first time or rebuild solution run (you can tab this to autofill it in terminal)
+```bash
+build.bat
+```
+To run solution again after it's already been built run
+```bash
+run.bat
+```
