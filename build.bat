@@ -17,5 +17,5 @@ if %errorlevel% neq 0 (
 )
 echo.
 echo Running application...
-.\build\Debug\app.exe
+.\build\Debug\CreditRoll.exe
 pause

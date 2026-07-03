@@ -1,16 +1,21 @@
+set(CMAKE_TOOLCHAIN_FILE "C:/vcpkg/scripts/buildsystems/vcpkg.cmake")
+
 cmake_minimum_required(VERSION 3.11)
-project(raylib_template)
+project(CreditRoll)
 
-set(CMAKE_C_STANDARD 99)
+set(CMAKE_CXX_STANDARD 17)
 
-# Raylib paths
-set(RAYLIB_PATH "C:/raylib")
+# Tell CMake where to find the packages
+set(CMAKE_PREFIX_PATH "C:/vcpkg/installed/x64-windows")
 
-add_executable(app main.cpp)
+find_package(raylib REQUIRED)
+find_package(CURL REQUIRED)
+find_package(nlohmann_json REQUIRED)
 
-# Include directories
-target_include_directories(app PRIVATE "${RAYLIB_PATH}/include")
+add_executable(${PROJECT_NAME} main.cpp)
 
-# Link libraries
-target_link_directories(app PRIVATE "${RAYLIB_PATH}/lib")
-target_link_libraries(app raylib user32 gdi32 winmm)
+target_link_libraries(${PROJECT_NAME} PRIVATE 
+    raylib
+    CURL::libcurl
+    nlohmann_json::nlohmann_json
+)

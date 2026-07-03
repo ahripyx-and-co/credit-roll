@@ -26,6 +26,8 @@ x86/
 .DS_Store
 Thumbs.db
 
+config.json
+
 # CMake
 CMakeCache.txt
 CMakeFiles/
